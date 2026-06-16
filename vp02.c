@@ -49,6 +49,6 @@ int main(){
 	for(int i=0; i < 10; i++){
 		fprintf(arquivo,"%s \t %d \t %s \t R$%.2f \t R$%.2f\n", inv[i].prod, inv[i].quant, inv[i].local, inv[i].vu, inv[i].quant * inv[i].vu);
 	}                   
-	fclose(arquivo);                             
+	fclose(arquivo);  
+	getch();                           
 }
-	
